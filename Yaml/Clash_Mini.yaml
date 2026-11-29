@@ -1,6 +1,6 @@
 # 深巷有喵的「Clash_Mini」配置
-# 日期：2026-07-17
-# 版本：3.0.4
+# 日期：2026-11-30
+# 版本：3.0.5
 # 配置作者：https://github.com/Rabbit-Spec
 # 适用版本：所有使用 Mihomo 内核的程序
 
@@ -119,6 +119,7 @@ FallBack: &FallBack {type: fallback, interval: 5, lazy: true, url: 'http://cp.cl
 
 # 锚点 - 规则参数 [每天更新一次订阅规则，更新规则时使用Proxy策略]
 RuleSet: &RuleSet {type: http, behavior: classical, interval: 86400, format: yaml, proxy: Proxy}
+Domain: &Domain {type: http, behavior: domain, interval: 86400, format: yaml, proxy: Proxy}
 
 # 策略组
 proxy-groups: 
@@ -162,12 +163,12 @@ rule-providers:
     path: './RuleSet/Proxy.yaml'
 
   China:
-    <<: *RuleSet
+    <<: *Domain
     url: 'https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Rules/China.yaml'
     path: './RuleSet/China.yaml'
 
   ChinaCIDR:
-    <<: *RuleSet
+    <<: *Domain
     url: 'https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Rules/ChinaCIDR.yaml'
     path: './RuleSet/ChinaCIDR.yaml'
 
