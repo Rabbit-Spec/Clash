@@ -1,25 +1,11 @@
-# NAME: 深巷有喵的「Whatsapp」规则
+# NAME: 深巷有喵的「WhatsApp」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.11.29 10:43:34
-# TOTAL: 30
+# UPDATED: 2026.11.29 15:45:25
+# TOTAL: 16
 
 payload:
-  # ======= 上游同步规则 ========
-  - DOMAIN,graph.facebook.com
-  - DOMAIN-SUFFIX,bintray.com
-  - DOMAIN-SUFFIX,wa.me
-  - DOMAIN-SUFFIX,whatsapp-plus.info
-  - DOMAIN-SUFFIX,whatsapp-plus.me
-  - DOMAIN-SUFFIX,whatsapp-plus.net
-  - DOMAIN-SUFFIX,whatsapp.biz
-  - DOMAIN-SUFFIX,whatsapp.cc
-  - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,whatsapp.info
-  - DOMAIN-SUFFIX,whatsapp.net
-  - DOMAIN-SUFFIX,whatsapp.org
-  - DOMAIN-SUFFIX,whatsapp.tv
-  - DOMAIN-SUFFIX,whatsappbrand.com
+  # ======= Matrix-io ========
   - DOMAIN-KEYWORD,whatsapp
   - IP-CIDR,108.168.174.0/16,no-resolve
   - IP-CIDR,158.85.224.160/27,no-resolve
