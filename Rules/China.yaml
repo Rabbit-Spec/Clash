@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「China」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.01 19:28:19
-# TOTAL: 110262
+# UPDATED: 2026.12.03 01:58:40
+# TOTAL: 110268
 
 payload:
   # ======= 手动维护规则 ========
@@ -2079,8 +2079,6 @@ payload:
   - '+.123hala.com'
   - '+.123hao.com'
   - '+.123huaiyun.com'
-  - '+.123juzi.com'
-  - '+.123juzi.net'
   - '+.123kanfang.com'
   - '+.123langlang.com'
   - '+.123lm.com'
@@ -9120,6 +9118,7 @@ payload:
   - '+.95xiu.com'
   - '+.95ye.com'
   - '+.95yijing.com'
+  - '+.95ykf.com'
   - '+.960123.com'
   - '+.960638.com'
   - '+.96090090.com'
@@ -20357,6 +20356,7 @@ payload:
   - '+.chatopera.com'
   - '+.chatppt.com'
   - '+.chatqp.net'
+  - '+.chatterflycdn.com'
   - '+.chatvgx.com'
   - '+.chatyygpt.com'
   - '+.chawo.com'
@@ -21383,6 +21383,7 @@ payload:
   - '+.chinahosesupply.com'
   - '+.chinahotelgz.com'
   - '+.chinahpa.org'
+  - '+.chinahpsy.com'
   - '+.chinahqjjw.com'
   - '+.chinahr.com'
   - '+.chinahrt.com'
@@ -64103,6 +64104,7 @@ payload:
   - '+.meiyujt.net'
   - '+.meiyuko.com'
   - '+.meiyuwang.com'
+  - '+.meizgd.com'
   - '+.meizhan.com'
   - '+.meizhandian.com'
   - '+.meizhanggui.cc'
@@ -73525,7 +73527,9 @@ payload:
   - '+.qifeng-safety.com'
   - '+.qifeng.com'
   - '+.qifenxiao.com'
+  - '+.qifu.com'
   - '+.qifu.me'
+  - '+.qifu.tech'
   - '+.qifuip.com'
   - '+.qigonggate.com'
   - '+.qigongworld.net'
@@ -83657,6 +83661,7 @@ payload:
   - '+.styles-sys.com'
   - '+.stzc.com'
   - '+.stztz.com'
+  - '+.stzy.com'
   - '+.stzzx.com'
   - '+.su-jiao.com'
   - '+.su-long.com'
@@ -91483,6 +91488,7 @@ payload:
   - '+.viczz.com'
   - '+.vid12060hl.com'
   - '+.viday.org'
+  - '+.vidda.tv'
   - '+.videaba.com'
   - '+.videasoft.com'
   - '+.video-study.com'
