@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.03 01:58:40
-# TOTAL: 27299
+# UPDATED: 2026.12.04 05:57:48
+# TOTAL: 27301
 
 payload:
   # ======= 手动维护规则 ========
@@ -24468,6 +24468,7 @@ payload:
   - DOMAIN-SUFFIX,viber.co
   - DOMAIN-SUFFIX,viber.com
   - DOMAIN-SUFFIX,viber.me
+  - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,victimsofcommunism.org
   - DOMAIN-SUFFIX,vid.me
   - DOMAIN-SUFFIX,vidble.com
@@ -26711,6 +26712,7 @@ payload:
   - DOMAIN-SUFFIX,yb-payment.ru
   - DOMAIN-SUFFIX,yccdn.ru
   - DOMAIN-SUFFIX,yclients.com
+  - DOMAIN-SUFFIX,yclients.ru
   - DOMAIN-SUFFIX,ycombinator.com
   - DOMAIN-SUFFIX,ydb.tech
   - DOMAIN-SUFFIX,ydn.com.tw

@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「China」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.03 01:58:40
-# TOTAL: 110268
+# UPDATED: 2026.12.04 05:57:48
+# TOTAL: 110272
 
 payload:
   # ======= 手动维护规则 ========
@@ -36708,6 +36708,7 @@ payload:
   - '+.gdolai.com'
   - '+.gdou.com'
   - '+.gdpace.com'
+  - '+.gdpass.com'
   - '+.gdpcdz.com'
   - '+.gdpdd.com'
   - '+.gdpengquan.com'
@@ -41701,6 +41702,7 @@ payload:
   - '+.gzmpc.com'
   - '+.gzmri.com'
   - '+.gzmstech.com'
+  - '+.gzmtr.cc'
   - '+.gzmtr.com'
   - '+.gzmtrticket.com'
   - '+.gzmylike.com'
@@ -79916,6 +79918,7 @@ payload:
   - '+.shenzhenjgw.com'
   - '+.shenzhenlianhua.com'
   - '+.shenzhenmakerfaire.com'
+  - '+.shenzhenmc.com'
   - '+.shenzhenshouxin.com'
   - '+.shenzhenshuixie.com'
   - '+.shenzhentong.com'
@@ -103782,6 +103785,7 @@ payload:
   - '+.yoyokko.com'
   - '+.yoyoogo.com'
   - '+.yoyosc.com'
+  - '+.yoyoticket.com'
   - '+.yoyotown.com'
   - '+.yoyou.com'
   - '+.yoytang.com'
