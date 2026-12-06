@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.05 12:02:25
-# TOTAL: 27307
+# UPDATED: 2026.12.06 11:40:18
+# TOTAL: 27313
 
 payload:
   # ======= 手动维护规则 ========
@@ -5583,6 +5583,9 @@ payload:
   - DOMAIN-SUFFIX,bybit.biz
   - DOMAIN-SUFFIX,bybit.cloud
   - DOMAIN-SUFFIX,bybit.com
+  - DOMAIN-SUFFIX,bybit.eu
+  - DOMAIN-SUFFIX,bybit.kz
+  - DOMAIN-SUFFIX,bybit.org
   - DOMAIN-SUFFIX,bybitglobal.com
   - DOMAIN-SUFFIX,bycbe.com
   - DOMAIN-SUFFIX,bycsi.com
@@ -9599,7 +9602,9 @@ payload:
   - DOMAIN-SUFFIX,fetlife.com
   - DOMAIN-SUFFIX,ff.im
   - DOMAIN-SUFFIX,ffacebook.com
+  - DOMAIN-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - DOMAIN-SUFFIX,ffddff.com
+  - DOMAIN-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de
   - DOMAIN-SUFFIX,fffdm.com
   - DOMAIN-SUFFIX,fffucked.com
   - DOMAIN-SUFFIX,fflick.com
@@ -25769,6 +25774,7 @@ payload:
   - DOMAIN-SUFFIX,wsjplus.com
   - DOMAIN-SUFFIX,wsjshop.com
   - DOMAIN-SUFFIX,wsjwine.com
+  - DOMAIN-SUFFIX,wsot2022.com
   - DOMAIN-SUFFIX,wtfpass.com
   - DOMAIN-SUFFIX,wtfpeople.com
   - DOMAIN-SUFFIX,wtmobile.com
