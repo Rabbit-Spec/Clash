@@ -35,12 +35,14 @@
 ### 怎么选、怎么用？
 
 ### 1. 挑一个适合你的版本
-仓库里准备了两套现成模板，按自己平时的习惯二选一就行：
+仓库里准备了三套现成模板，按自己平时的习惯挑一套就行：
 
 * **迷你版（省心首选）**：https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Yaml/Clash_Mini.yaml  
   只保留 `Proxy`、`Apple`、`AIGC` 和 `GlobalMedia` 四个核心入口加上 5 个地区自动容灾组，装好基本不用再管。
 * **完整版（精细分流）**：https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Yaml/Clash_Max.yaml  
   把 `YouTube`、`Netflix`、`Disney+`、`Spotify`、`TikTok`、`BiliBili`、`Telegram`、`Microsoft`、`Game` 全部拆成独立策略组，适合手里有多个地区节点、想单独指定流媒体出口的朋友。
+* **双机场版（主备容灾）**：https://raw.githubusercontent.com/Rabbit-Spec/Clash/Master/Yaml/Clash_Duo.yaml  
+  分流策略组与完整版保持一致，专门针对双订阅场景拆出 `订阅 A` 和 `订阅 B` 并自动加上 `[A]` / `[B]` 前缀，默认优先走订阅 A，故障时自动回退到订阅 B。
 
 ### 2. 只需改一行就能跑
 把上面的 YAML 文件下载到本地后用文本编辑器打开，搜索 **`proxy-providers`**，找到 `我的节点` 下面的 `url: '机场的订阅地址'`，把引号里的文字替换成你自己的机场 Clash / Mihomo 订阅链接（如果有多个机场，照着格式往下复制一段就行），保存导入客户端即可。
