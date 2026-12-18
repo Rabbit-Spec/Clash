@@ -1,15 +1,14 @@
 # NAME: 深巷有喵的「AIGC」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.17 10:58:17
-# TOTAL: 61
+# UPDATED: 2026.12.18 09:55:06
+# TOTAL: 60
 
 payload:
   # ======= 手动维护规则 ========
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
   # ======= Sukka ========
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,x.ai
   - DOMAIN-SUFFIX,ai.com
@@ -66,5 +65,5 @@ payload:
   - DOMAIN-SUFFIX,generativelanguage.googleapis.com
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN,daily-cloudcode-pa.sandbox.googleapis.com
-  - DOMAIN-KEYWORD,openai
   - DOMAIN-KEYWORD,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-KEYWORD,openai
