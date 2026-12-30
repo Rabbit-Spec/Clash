@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「China」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.29 12:32:31
-# TOTAL: 108561
+# UPDATED: 2026.12.30 11:13:41
+# TOTAL: 108576
 
 payload:
   # ======= 手动维护规则 ========
@@ -10665,6 +10665,10 @@ payload:
   - '+.allrace.com'
   - '+.allred.vip'
   - '+.allsafeip.com'
+  - '+.allsaints.group'
+  - '+.allsaints.site'
+  - '+.allsaints.tv'
+  - '+.allsaintsm.com'
   - '+.allsaintsmusic.com'
   - '+.allschool.com'
   - '+.allschoolcdn.com'
@@ -11914,6 +11918,9 @@ payload:
   - '+.aso114.com'
   - '+.aso120.com'
   - '+.asoasm.com'
+  - '+.asofme.com'
+  - '+.asofone.com'
+  - '+.asofone.xyz'
   - '+.asosde.com'
   - '+.asosoaiid.com'
   - '+.asp168.com'
@@ -12793,6 +12800,7 @@ payload:
   - '+.baiduxiaodai.com'
   - '+.baiduxiaoshuo.com'
   - '+.baiduyangguang.org'
+  - '+.baiduyijian.com'
   - '+.baiduyun.com'
   - '+.baiduyun.wiki'
   - '+.baiduyuncdn.com'
@@ -18169,6 +18177,7 @@ payload:
   - '+.cddscj.com'
   - '+.cddsgk.com'
   - '+.cddwlkj.com'
+  - '+.cddyjy.com'
   - '+.cdeaa.com'
   - '+.cdedu.com'
   - '+.cdeledu.com'
@@ -18903,6 +18912,7 @@ payload:
   - '+.cgris.net'
   - '+.cgrpark.com'
   - '+.cgrzzl.com'
+  - '+.cgsan.com'
   - '+.cgsec.com'
   - '+.cgsfusion.com'
   - '+.cgsoft.net'
@@ -25339,6 +25349,7 @@ payload:
   - '+.cys.world'
   - '+.cysq.com'
   - '+.cystool.com'
+  - '+.cysuo.com'
   - '+.cyswkj.com'
   - '+.cyswxa.com'
   - '+.cysy-cn.com'
@@ -28513,6 +28524,7 @@ payload:
   - '+.doubanio.com'
   - '+.doubao-dev.com'
   - '+.doubao.com'
+  - '+.doubao.link'
   - '+.doubaoapps.com'
   - '+.doubaocdn.com'
   - '+.doubaozhidao.com'
@@ -55312,6 +55324,7 @@ payload:
   - '+.kdclub.net'
   - '+.kdcnu.com'
   - '+.kdf.ink'
+  - '+.kdgalaxy.com'
   - '+.kdgcsoft.com'
   - '+.kdhaf.com'
   - '+.kdhj-edu.net'
@@ -71872,6 +71885,7 @@ payload:
   - '+.qianwanku.com'
   - '+.qianwen.com'
   - '+.qianwenai.com'
+  - '+.qianwenaiapi.com'
   - '+.qianxiangbank.com'
   - '+.qianxibj.net'
   - '+.qianximiye.com'
@@ -85285,6 +85299,7 @@ payload:
   - '+.tencentcloudipv6.com'
   - '+.tencentcloudlab.com'
   - '+.tencentcloudlive.com'
+  - '+.tencentcloudmaas.com'
   - '+.tencentcloudmarket.com'
   - '+.tencentcloudmq.com'
   - '+.tencentcloudns.com'
