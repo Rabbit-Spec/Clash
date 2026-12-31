@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.30 11:13:41
-# TOTAL: 27068
+# UPDATED: 2026.12.31 11:23:09
+# TOTAL: 27075
 
 payload:
   # ======= 手动维护规则 ========
@@ -1225,6 +1225,7 @@ payload:
   - DOMAIN-SUFFIX,ads.yandex
   - DOMAIN-SUFFIX,ads.youtube.com
   - DOMAIN-SUFFIX,adsadvisor.io
+  - DOMAIN-SUFFIX,adsbygoogle.com
   - DOMAIN-SUFFIX,adsense.com
   - DOMAIN-SUFFIX,adsensecustomsearchads.com
   - DOMAIN-SUFFIX,adsenseformobileapps.com
@@ -4284,6 +4285,7 @@ payload:
   - DOMAIN-SUFFIX,blurams.com
   - DOMAIN-SUFFIX,blylq.buzz
   - DOMAIN-SUFFIX,blz-contentstack.com
+  - DOMAIN-SUFFIX,blzstatic.com
   - DOMAIN-SUFFIX,bm-bank.ru
   - DOMAIN-SUFFIX,bmdru.com
   - DOMAIN-SUFFIX,bmi.ir
@@ -17555,6 +17557,7 @@ payload:
   - DOMAIN-SUFFIX,nudelive.com
   - DOMAIN-SUFFIX,nudematurewomenpics.com
   - DOMAIN-SUFFIX,nudemilfporn.com
+  - DOMAIN-SUFFIX,nudeov.com
   - DOMAIN-SUFFIX,nudes7.com
   - DOMAIN-SUFFIX,nudespree.com
   - DOMAIN-SUFFIX,nudeteen.org
@@ -19484,6 +19487,7 @@ payload:
   - DOMAIN-SUFFIX,prostores.com
   - DOMAIN-SUFFIX,prostudiobeatscybersale.com
   - DOMAIN-SUFFIX,prothots.com
+  - DOMAIN-SUFFIX,protobuf.dev
   - DOMAIN-SUFFIX,proton.me
   - DOMAIN-SUFFIX,protondb.com
   - DOMAIN-SUFFIX,protonmail.ch
@@ -20685,6 +20689,7 @@ payload:
   - DOMAIN-SUFFIX,screenwisetrendspanel.com
   - DOMAIN-SUFFIX,screw-my-wife.com
   - DOMAIN-SUFFIX,scribd.com
+  - DOMAIN-SUFFIX,scriptcat.org
   - DOMAIN-SUFFIX,scripts-for-ucoz.ru
   - DOMAIN-SUFFIX,scriptspot.com
   - DOMAIN-SUFFIX,scrolller.com
@@ -24564,6 +24569,7 @@ payload:
   - DOMAIN-SUFFIX,vmwservices.com
   - DOMAIN-SUFFIX,vmwxw.com
   - DOMAIN-SUFFIX,vnanchoi.ca
+  - DOMAIN-SUFFIX,vneshtbank.ru
   - DOMAIN-SUFFIX,vnet.link
   - DOMAIN-SUFFIX,vnware.net
   - DOMAIN-SUFFIX,voa.gov
@@ -25446,6 +25452,7 @@ payload:
   - DOMAIN-SUFFIX,wordpress.tv
   - DOMAIN-SUFFIX,work2icu.org
   - DOMAIN-SUFFIX,workatruna.com
+  - DOMAIN-SUFFIX,workbuddy.ai
   - DOMAIN-SUFFIX,workerempowerment.org
   - DOMAIN-SUFFIX,workers.dev
   - DOMAIN-SUFFIX,workplace.com
