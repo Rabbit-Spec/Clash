@@ -1,8 +1,8 @@
 # NAME: 深巷有喵的「Proxy」规则
 # AUTHOR: Rabbit-Spec
 # REPO: https://github.com/Rabbit-Spec/Clash
-# UPDATED: 2026.12.31 11:23:09
-# TOTAL: 27075
+# UPDATED: 2027.01.01 11:29:45
+# TOTAL: 27076
 
 payload:
   # ======= 手动维护规则 ========
@@ -23353,6 +23353,7 @@ payload:
   - DOMAIN-SUFFIX,tsundora.com
   - DOMAIN-SUFFIX,tsuradou.noonvob.com
   - DOMAIN-SUFFIX,tsyum.com
+  - DOMAIN-SUFFIX,tt.ru
   - DOMAIN-SUFFIX,tt1069.com
   - DOMAIN-SUFFIX,ttcdn-us.com
   - DOMAIN-SUFFIX,ttl.com.tw
